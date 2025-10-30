@@ -1,0 +1,6 @@
+[submodule "reserve_flow_maui"]
+	path = reserve_flow_maui
+	url = https://github.com/joneng032/reserve-flow-2026-ai.git
+[submodule "reserve_flow_2026"]
+	path = reserve_flow_2026
+	url = https://github.com/joneng032/reserve_flow_2026.git
